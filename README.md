@@ -14,7 +14,7 @@ The mazes are randomly generated using recursive backtracking. The enemies use B
 
 ## Preview
 
-![Gameplay of the project](files/gameplay.mp4)
+![Gameplay of the project](files/preview.gif)
 
 ## Dependencies
 
