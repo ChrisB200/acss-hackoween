@@ -9,8 +9,9 @@ The mazes are randomly generated using recursive backtracking. The enemies use B
 ## Table of Contents
 
 - [Preview](#preview)
-- [Platforms](#platforms)
 - [Dependencies](#dependencies)
+- [Installation](#installation)
+- [Usage](#usage)
 
 ## Preview
 
